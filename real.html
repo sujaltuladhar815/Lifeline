@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Bank Admin Dashboard</title>
+  <link rel="stylesheet" href="real.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Lifeline</h2>
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Manage Users</li>
+        <li>Blood Inventory</li>
+        <li>Requests</li>
+        <li><a href="edit-events.php">Events</a></li>
+        <li>Reports</li>
+        <li>Settings</li>
+        <li>Logout</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header>
+        <h1>Admin Dashboard</h1>
+        <p>Welcome back, Admin 👋</p>
+      </header>
+
+      <!-- Stats Cards -->
+      <section class="cards">
+        <div class="card">
+          <h3>Total Donors</h3>
+          <p>1,245</p>
+        </div>
+        <div class="card">
+          <h3>Available Units</h3>
+          <p>342</p>
+        </div>
+        <div class="card">
+          <h3>Pending Requests</h3>
+          <p>15</p>
+        </div>
+        <div class="card">
+          <h3>Upcoming Events</h3>
+          <p>3</p>
+        </div>
+      </section>
+
+      <!-- Recent Requests Table -->
+      <section class="table-section">
+        <h2>Recent Blood Requests</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Patient</th>
+              <th>Blood Group</th>
+              <th>Hospital</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ramesh Shrestha</td>
+              <td>A+</td>
+              <td>Patan Hospital</td>
+              <td><span class="status pending">Pending</span></td>
+              <td>2025-09-23</td>
+            </tr>
+            <tr>
+              <td>Sita Lama</td>
+              <td>O-</td>
+              <td>Teaching Hospital</td>
+              <td><span class="status approved">Approved</span></td>
+              <td>2025-09-22</td>
+            </tr>
+            <tr>
+              <td>Kiran Tamang</td>
+              <td>B+</td>
+              <td>Bir Hospital</td>
+              <td><span class="status rejected">Rejected</span></td>
+              <td>2025-09-20</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

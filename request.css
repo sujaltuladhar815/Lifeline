@@ -1,0 +1,79 @@
+.analytics-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+.card {
+  flex: 1;
+  min-width: 200px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  border-top: 5px solid #c62828;
+}
+.card h3 {
+  margin: 0;
+  color: #c62828;
+  font-size: 18px;
+}
+.card p {
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  margin-top: 5px;
+}
+
+.requests-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.requests-table th,
+.requests-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+.requests-table th {
+  background-color: #c62828;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.requests-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.status-pending {
+  color: orange;
+  font-weight: bold;
+}
+.status-approved {
+  color: green;
+  font-weight: bold;
+}
+.status-cancelled {
+  color: red;
+  font-weight: bold;
+}
+
+select {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+button {
+  padding: 5px 10px;
+  background: #c62828;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #a81d1d;
+}

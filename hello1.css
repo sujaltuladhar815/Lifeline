@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+.dashboard {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #c62828; /* Blood red */
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 12px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.sidebar ul li a:visited {
+  color: #fff;
+}
+
+.sidebar ul li a:hover {
+  color: #fff;
+}
+.main-content {
+  flex: 1;
+  padding-left: 70px;
+  margin-left: 220px;
+  margin-right: 50px;
+}
+.main-content header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main-content header h1 {
+  font-size: 28px;
+  color: #b71c1c;
+  margin-bottom: 5px;
+}
+
+.main-content header p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* Cards Section */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 25px 20px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Color themes */
+.card.red {
+  border-top: 6px solid #c62828;
+}
+.card.green {
+  border-top: 6px solid #2e7d32;
+}
+.card.yellow {
+  border-top: 6px solid #f9a825;
+}
+.card.blue {
+  border-top: 6px solid #1565c0;
+}
+
+/* Table Section */
+.table-section {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-section h2 {
+  color: #b71c1c;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #c62828;
+  color: #fff;
+}
+
+thead th {
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  color: #333;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  background-color: red;
+}
+
+.status.pending {
+  background: #f9a825;
+} /* Yellow */
+.status.approved {
+  background: #2e7d32;
+} /* Green */
+.status.cancelled {
+  background: #d32f2f;
+} /* Red */

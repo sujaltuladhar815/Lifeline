@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donation Eligibility</title>
+</head>
+<body>
+  <h2>Blood Donation Eligibility Form</h2>
+  <form action="check_eligibility.php" method="POST">
+    <label>Name:</label>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Age (18-65):</label>
+    <input type="number" name="age" required><br><br>
+
+    <label>Weight (min 45kg):</label>
+    <input type="number" name="weight" required><br><br>
+
+    <label>Do you feel healthy?</label>
+    <select name="healthy" required>
+      <option value="yes">Yes</option><option value="no">No</option>
+    </select><br><br>
+
+    <label>Donated in last 3/4 months?</label>
+    <select name="recent_donation" required>
+      <option value="no">No</option><option value="yes">Yes</option>
+    </select><br><br>
+
+    <label>Chronic disease (HIV, Hepatitis, Cancer, Heart)?</label>
+    <select name="disease" required>
+      <option value="no">No</option><option value="yes">Yes</option>
+    </select><br><br>
+
+    <label>Pregnant/Breastfeeding? (for women)</label>
+    <select name="pregnant" required>
+      <option value="no">No</option><option value="yes">Yes</option>
+      <option value="na">Not Applicable</option>
+    </select><br><br>
+
+    <input type="checkbox" name="consent" required> I agree<br><br>
+
+    <button type="submit">Check Eligibility</button>
+  </form>
+</body>
+</html>

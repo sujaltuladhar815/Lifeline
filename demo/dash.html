@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lifeline Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <!-- Top Navbar -->
+    <nav class="navbar">
+      <div class="logo">🩸 Lifeline Admin</div>
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Users</li>
+        <li>Inventory</li>
+        <li>Requests</li>
+        <li>Events</li>
+        <li>Reports</li>
+        <li>Settings</li>
+      </ul>
+    </nav>
+
+    <!-- Main content -->
+    <div class="container">
+      <!-- Greeting -->
+      <div class="greeting">
+        <h1>Hello Admin 👋</h1>
+        <p>Here’s an overview of today’s activity.</p>
+      </div>
+
+      <!-- Quick Stats -->
+      <section class="stats">
+        <div class="stat-card">
+          <span class="icon">👥</span>
+          <div>
+            <h3>1,245</h3>
+            <p>Total Donors</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="icon">💉</span>
+          <div>
+            <h3>342</h3>
+            <p>Units Available</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="icon">📩</span>
+          <div>
+            <h3>15</h3>
+            <p>Pending Requests</p>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="icon">📅</span>
+          <div>
+            <h3>3</h3>
+            <p>Upcoming Events</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Content Grid -->
+      <div class="grid">
+        <!-- Blood Requests -->
+        <section class="card">
+          <h2>Recent Requests</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Patient</th>
+                <th>Blood Group</th>
+                <th>Hospital</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ramesh Shrestha</td>
+                <td>A+</td>
+                <td>Patan Hospital</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>Sita Lama</td>
+                <td>O-</td>
+                <td>Teaching Hospital</td>
+                <td><span class="status approved">Approved</span></td>
+              </tr>
+              <tr>
+                <td>Kiran Tamang</td>
+                <td>B+</td>
+                <td>Bir Hospital</td>
+                <td><span class="status rejected">Rejected</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Inventory -->
+        <section class="card">
+          <h2>Blood Inventory</h2>
+          <ul class="inventory">
+            <li><span>A+</span> 120 units</li>
+            <li><span>O+</span> 95 units</li>
+            <li><span>B+</span> 80 units</li>
+            <li><span>AB-</span> 15 units</li>
+            <li><span>O-</span> 10 units</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
